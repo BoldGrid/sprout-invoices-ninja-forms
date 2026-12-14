@@ -1,11 +1,17 @@
 <?php if ( ! defined( 'ABSPATH' ) ) { exit; }
 
+
+if ( ! defined( 'SI_NINJA_EOL_NOTICE' ) ) {
+	define( 'SI_NINJA_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/includes/class-ninja-eol-notice.php';
+}
+
 /*
  * Plugin Name: Sprout Invoices + Ninja Forms
  * Plugin URI: https://sproutapps.co/sprout-invoices/integrations/
  * Description: Allows for a form submitted by Ninja Forms to create all necessary records to send your client an invoice or estimate.
  * Author: Sprout Apps
- * Version: 1.3.1
+ * Version: 1.3.2
  * Author URI: https://sproutapps.co
  * Text Domain: sprout-invoices
  * Domain Path: languages
